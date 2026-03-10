@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF000000</color>
+    
+    <color name="background_color">#0F172A</color>
+    <color name="primary_blue">#6366F1</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    
+    <color name="stat_icon_1_bg">#1E293B</color>
+    <color name="stat_icon_1_tint">#818CF8</color>
+    <color name="stat_icon_2_bg">#1E293B</color>
+    <color name="stat_icon_2_tint">#34D399</color>
+    <color name="stat_icon_3_bg">#1E293B</color>
+    <color name="stat_icon_3_tint">#FBBF24</color>
+    
+    <color name="divider_color">#334155</color>
+
+    <color name="correct_green">#34D399</color>
+    <color name="incorrect_red">#F87171</color>
+    <color name="accuracy_orange">#FBBF24</color>
+    <color name="success_rate_bg">#1E293B</color>
+</resources>
